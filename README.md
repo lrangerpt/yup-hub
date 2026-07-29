@@ -1,141 +1,80 @@
-# Yup, it's a Hub - Static Website
+# Yup, it's a Hub
 
-A pixel-perfect rebuild of the yupitsahub.com website as a static HTML/CSS/JS site, suitable for hosting on GitHub Pages or any static hosting service.
+Official website for **Yup, it's a Hub** - A collaborative design network based in Lisbon, Portugal.
 
-## Features
+🌐 **Live Site:** [yupitsahub.com](https://lrangerpt.github.io/yup-hub/)
 
-- **Fully Static**: Pure HTML, CSS, and vanilla JavaScript - no dependencies or build process required
-- **Responsive Design**: Optimized for all screen sizes from mobile to desktop
-- **Image Slider**: Auto-playing gallery with navigation dots and touch/swipe support
-- **Smooth Animations**: Uses AOS (Animate On Scroll) library for entrance animations
-- **SEO Optimized**: Includes proper meta tags, Open Graph, and Schema.org structured data
-- **Performance**: WebP images for optimal loading times
+---
 
-## Project Structure
+## About Yup, it's a Hub
 
-```
-yup/
-├── index.html          # Main HTML file
-├── css/
-│   └── styles.css      # All styling
-├── js/
-│   └── slider.js       # Image slider functionality
-├── images/             # All website images
-│   ├── foto1.webp through foto16.webp
-│   ├── 2.webp
-│   ├── instagram.svg
-│   ├── LinkedIn.svg
-│   └── logo-home.svg
-└── README.md          # This file
-```
+We are not an agency. We are a **collaborative team of designers** created among longtime trusted friends who discovered the value of **Open Collaboration**.
 
-## Deployment to GitHub Pages
+Based in **Lisbon** since **2020**, we adopt a network model that allows us to allocate the best talent suited to each project, creating unique products and shedding unnecessary overhead.
 
-### Option 1: Using GitHub Web Interface
+### Our Services
 
-1. Create a new repository on GitHub
-2. Upload all files to the repository
-3. Go to Settings → Pages
-4. Under "Source", select "Deploy from a branch"
-5. Select the `main` branch and `/ (root)` folder
-6. Click Save
-7. Your site will be available at `https://yourusername.github.io/repository-name/`
+- Strategy & Positioning
+- Identity Design
+- Graphics & Motion
+- Editorial & Production
+- Products & Packaging
+- Exhibitions & Installations
+- Websites & Digital Experiences
+- Advertising
 
-### Option 2: Using Git Command Line
-
-```bash
-# Initialize git repository
-git init
-
-# Add all files
-git add .
-
-# Commit files
-git commit -m "Initial commit: Static website rebuild"
-
-# Add your GitHub repository as remote
-git remote add origin https://github.com/yourusername/your-repo-name.git
-
-# Push to GitHub
-git branch -M main
-git push -u origin main
-```
-
-Then enable GitHub Pages in repository Settings → Pages.
-
-### Option 3: Custom Domain
-
-If you want to use a custom domain (like yupitsahub.com):
-
-1. In your repository, create a file named `CNAME` in the root directory
-2. Add your domain name (e.g., `yupitsahub.com`) to this file
-3. In your domain registrar's DNS settings, add:
-   - For apex domain (yupitsahub.com): A records pointing to GitHub's IPs:
-     - 185.199.108.153
-     - 185.199.109.153
-     - 185.199.110.153
-     - 185.199.111.153
-   - For www subdomain: CNAME record pointing to `yourusername.github.io`
-
-## Alternative Free Hosting Options
-
-### Netlify
-1. Sign up at [netlify.com](https://www.netlify.com)
-2. Drag and drop the entire `yup` folder
-3. Site goes live immediately with a custom URL
-
-### Vercel
-1. Sign up at [vercel.com](https://vercel.com)
-2. Import your GitHub repository or drag and drop files
-3. Automatic deployment
-
-### Cloudflare Pages
-1. Sign up at [pages.cloudflare.com](https://pages.cloudflare.com)
-2. Connect your GitHub repository
-3. Deploy with zero configuration
-
-## Local Development
-
-To test locally, simply open `index.html` in a web browser, or use a local server:
-
-```bash
-# Python 3
-python -m http.server 8000
-
-# Node.js (if you have http-server installed)
-npx http-server
-
-# PHP
-php -S localhost:8000
-```
-
-Then visit `http://localhost:8000` in your browser.
-
-## Browser Support
-
-- Chrome/Edge (latest)
-- Firefox (latest)
-- Safari (latest)
-- Mobile browsers (iOS Safari, Chrome Android)
-
-## Credits
-
-**Original Website**: [yupitsahub.com](https://yupitsahub.com)
-
-**Fonts**:
-- Inter (Google Fonts)
-- PT Sans (Google Fonts)
-
-**Libraries**:
-- AOS (Animate On Scroll) - v2.3.4
-
-## License
-
-This is a rebuild for migration purposes. All content and branding belong to Yup, it's a Hub.
+---
 
 ## Contact
 
-For the original Yup Hub:
-- Email: contact@yupitsahub.com
-- Instagram: [@yup_its_a_hub](https://www.instagram.com/yup_its_a_hub/)
-- LinkedIn: [yup-its-a-hub](https://www.linkedin.com/company/yup-its-a-hub/)
+- **Email:** [contact@yupitsahub.com](mailto:contact@yupitsahub.com)
+- **Instagram:** [@yup_its_a_hub](https://www.instagram.com/yup_its_a_hub/)
+- **LinkedIn:** [yup-its-a-hub](https://www.linkedin.com/company/yup-its-a-hub/)
+
+---
+
+## Partners
+
+We collaborate with **PAPORI** and **5002** agencies to create integrated Visual Design solutions.
+
+---
+
+## Website
+
+This repository contains the source code for our website - a modern, performant, and accessible web experience built with:
+
+- **HTML5** with semantic markup
+- **CSS3** with responsive design
+- **Vanilla JavaScript** for interactive elements
+- **WebP images** for optimal performance
+- **Full SEO optimization**
+- **WCAG 2.1 accessibility compliance**
+
+### Performance
+
+- ⚡ PageSpeed Score: 90+
+- 📱 Mobile-first responsive design
+- ♿ Full accessibility support
+- 🔍 Comprehensive SEO optimization
+
+---
+
+## License
+
+© 2020-2026 Yup, it's a Hub. All rights reserved.
+
+All content, branding, and design work showcased on this website are the property of Yup, it's a Hub and its respective clients.
+
+---
+
+## Technical Documentation
+
+For developers and technical contributors, additional documentation is available:
+
+- [Technical Setup Guide](TECHNICAL-SETUP.md)
+- [Deployment Guide](DEPLOYMENT-GUIDE.md)
+- [SEO Documentation](SEO-DOCUMENTATION.md)
+
+---
+
+**Yup, it's time to connect.**

@@ -36,3 +36,18 @@ logs
 # Temporary files
 tmp/
 temp/
+
+# Build files
+dist/
+build/
+
+# Environment files (if any are added)
+.env
+.env.local
+
+# Node modules (if npm is ever used)
+node_modules/
+
+# Backup files
+*.bak
+*.backup
