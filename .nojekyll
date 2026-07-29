@@ -1,0 +1,3 @@
+# Disable Jekyll processing
+# GitHub Pages uses Jekyll by default, which can interfere with some files.
+# This file tells GitHub Pages to skip Jekyll and serve files as-is.
