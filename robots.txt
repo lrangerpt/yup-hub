@@ -9,7 +9,7 @@ Disallow: /css/
 Crawl-delay: 1
 
 # Sitemap location
-Sitemap: https://yupitsahub.com/sitemap.xml
+Sitemap: https://lrangerpt.github.io/yup-hub/sitemap.xml
 
 # Specific bot rules
 User-agent: Googlebot
