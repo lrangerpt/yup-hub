@@ -1,0 +1,23 @@
+{
+    "name": "Yup, it's a Hub",
+    "short_name": "Yup Hub",
+    "description": "Collaborative design network based in Lisbon since 2020. Strategy, identity, graphics, motion, editorial, packaging, exhibitions, websites & advertising.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#ffffff",
+    "orientation": "portrait-primary",
+    "dir": "ltr",
+    "lang": "en-US",
+    "icons": [
+        {
+            "src": "images/logo-home.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": ["business", "design", "lifestyle"],
+    "scope": "/",
+    "related_applications": []
+}
