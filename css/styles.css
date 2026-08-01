@@ -42,6 +42,13 @@ body {
     overflow: hidden;
 }
 
+@media (max-width: 1120px) {
+    #main-section {
+        overflow: visible;
+        max-height: none;
+    }
+}
+
 .section-inner-wrap {
     max-width: 100%;
     height: 100%;
